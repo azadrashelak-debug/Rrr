@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Smart UAEO",
+  "description": "Offline-first farmer record manager with Bengali NID OCR text parsing, duplicate detection, Excel (.xlsx) export, and JSON backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

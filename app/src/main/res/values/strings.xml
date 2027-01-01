@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Smart UAEO</string>
+    <string name="app_subtitle">স্মার্ট কৃষক তথ্য ব্যবস্থাপনা</string>
+
+    <!-- Navigation -->
+    <string name="nav_records">তালিকা</string>
+    <string name="nav_ocr">OCR এন্ট্রি</string>
+    <string name="nav_export">এক্সপোর্ট</string>
+
+    <!-- Common Actions -->
+    <string name="action_add_farmer">নতুন কৃষক</string>
+    <string name="action_edit">এডিট</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_clear">মুছুন</string>
+    <string name="action_paste">পেস্ট</string>
+    <string name="action_select_all">সব বাছাই</string>
+    <string name="action_deselect_all">বাছাই বাতিল</string>
+    <string name="action_close">বন্ধ করুন</string>
+
+    <!-- View Mode -->
+    <string name="view_cards">কার্ড</string>
+    <string name="view_table">টেবিল</string>
+
+    <!-- Search & Stats -->
+    <string name="search_hint">নাম, NID, মোবাইল বা গ্রাম দিয়ে খুঁজুন…</string>
+    <string name="stat_total">মোট রেকর্ড</string>
+    <string name="stat_selected">বাছাইকৃত</string>
+    <string name="stat_duplicates">ডুপ্লিকেট NID</string>
+
+    <!-- Empty State -->
+    <string name="empty_title">কোনো কৃষকের রেকর্ড নেই</string>
+    <string name="empty_subtitle">নতুন কৃষক যুক্ত করুন, NID OCR টেক্সট পেস্ট করুন অথবা পুরোনো JSON ব্যাকআপ রিস্টোর করুন।</string>
+    <string name="empty_search_title">কোনো ফলাফল পাওয়া যায়নি</string>
+    <string name="empty_search_subtitle">অন্য নাম, NID নম্বর বা গ্রাম দিয়ে চেষ্টা করুন।</string>
+
+    <!-- Column Labels -->
+    <string name="col_farmer_name">কৃষকের নাম</string>
+    <string name="col_father_name">পিতার নাম</string>
+    <string name="col_mother_name">মাতার নাম</string>
+    <string name="col_dob">জন্ম তারিখ</string>
+    <string name="col_village">গ্রাম</string>
+    <string name="col_union">ইউনিয়ন</string>
+    <string name="col_nid">NID নম্বর</string>
+    <string name="col_mobile">মোবাইল</string>
+    <string name="col_land_size">জমির পরিমাণ</string>
+    <string name="col_fertilizer_qty">সারের পরিমাণ</string>
+    <string name="col_dealer_date">ডিলার/তারিখ</string>
+    <string name="unnamed_farmer">নামহীন</string>
+
+    <!-- Modal / Edit Dialog -->
+    <string name="modal_title_add">নতুন কৃষকের তথ্য যাচাই ও সংরক্ষণ</string>
+    <string name="modal_title_edit">কৃষকের তথ্য সম্পাদনা</string>
+    <string name="ocr_paste_hint">এখানে NID স্ক্যান/OCR টেক্সট পেস্ট করুন (বাংলা বা ইংরেজি)…</string>
+    <string name="ocr_apply_btn">টেক্সট বিশ্লেষণ করুন</string>
+    <string name="delete_confirm_title">রেকর্ড মুছে ফেলবেন?</string>
+    <string name="delete_confirm_body">এই কৃষকের তথ্য তালিকা থেকে স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="duplicate_nid_inline_warning">সতর্কতা: এই NID নম্বরটি তালিকায় আগে থেকেই রয়েছে।</string>
+
+    <!-- OCR Entry Tab -->
+    <string name="ocr_tab_title">NID OCR টেক্সট পার্সার</string>
+    <string name="ocr_tab_subtitle">NID কার্ডের স্ক্যান করা লেখা পেস্ট করুন — বাংলা সংখ্যাও স্বয়ংক্রিয়ভাবে রূপান্তরিত হবে।</string>
+    <string name="ocr_parsed_preview">স্বয়ংক্রিয় শনাক্তকৃত তথ্য</string>
+    <string name="ocr_extra_fields">অতিরিক্ত কৃষি তথ্য</string>
+    <string name="ocr_save_to_list">তালিকায় যুক্ত করুন</string>
+    <string name="ocr_load_sample">নমুনা টেক্সট দেখুন</string>
+
+    <!-- Export & Backup Tab -->
+    <string name="export_xlsx_title">Excel (.xlsx) এক্সপোর্ট</string>
+    <string name="export_xlsx_subtitle">বাছাইকৃত সারি ও পছন্দের কলাম নির্বাচন করে এক্সেল ফাইল সংরক্ষণ করুন।</string>
+    <string name="export_columns_label">এক্সপোর্ট কলাম নির্বাচন</string>
+    <string name="export_xlsx_btn">XLSX ফাইল সংরক্ষণ করুন</string>
+    <string name="export_xlsx_share_btn">শেয়ার</string>
+    <string name="export_no_selection">আগে অন্তত একটি সারি বাছাই করুন।</string>
+
+    <string name="backup_section_title">JSON ব্যাকআপ ও রিস্টোর</string>
+    <string name="backup_section_subtitle">সব রেকর্ডের নিরাপদ ব্যাকআপ রাখুন অথবা পুরোনো ব্যাকআপ ফাইল থেকে ডুপ্লিকেট যাচাই করে রিস্টোর করুন।</string>
+    <string name="backup_download_btn">ব্যাকআপ JSON সংরক্ষণ</string>
+    <string name="backup_share_btn">JSON শেয়ার</string>
+    <string name="restore_merge_label">মার্জ মোড (বিদ্যমান NID আপডেট হবে)</string>
+    <string name="restore_replace_label">রিপ্লেস মোড (পুরোনো তালিকা প্রতিস্থাপন হবে)</string>
+    <string name="restore_pick_btn">JSON ফাইল বাছাই করুন</string>
+
+    <!-- Restore Preview -->
+    <string name="restore_preview_title">ব্যাকআপ রিস্টোর প্রিভিউ</string>
+    <string name="restore_skipped_title">বাদ পড়া ডুপ্লিকেট তালিকা</string>
+    <string name="restore_confirm_all">সব রিস্টোর</string>
+    <string name="restore_error_invalid_json">সঠিক JSON ফাইল নয়।</string>
+    <string name="restore_error_no_records">ব্যাকআপ ফাইলে records অ্যারে পাওয়া যায়নি।</string>
+    <string name="content_desc_app_logo">Smart UAEO কৃষি লোগো</string>
+    <string name="content_desc_header_banner">সবুজ ধানক্ষেত ব্যানার</string>
+    <string name="content_desc_empty_art">খালি কৃষক তালিকার চিত্র</string>
+    <string name="content_desc_duplicate_icon">ডুপ্লিকেট সতর্কতা</string>
+    <string name="content_desc_clear_search">অনুসন্ধান মুছুন</string>
+    <string name="content_desc_edit_record">রেকর্ড সম্পাদনা করুন</string>
+    <string name="content_desc_select_record">রেকর্ড বাছাই করুন</string>
+    <string name="content_desc_verify_badge">NID যাচাইকৃত</string>
+</resources>
